@@ -72,7 +72,7 @@
 
   <!-- Country Tag (Top Right) -->
   <rect x="736" y="22" width="76" height="20" rx="3" fill="#0f172a" stroke="#1e293b" stroke-width="0.8" />
-  <text x="746" y="35.5" fill="#94a3b8" font-size="10" font-weight="600" class="label-mono">INDIA 🇮🇳</text>
+  <text x="758" y="35.5" fill="#94a3b8" font-size="10" font-weight="600" class="label-mono">INDIA</text>
 
   <!-- Main Name Title -->
   <text x="36" y="80" fill="url(#textGrad)" font-size="34" font-weight="800" letter-spacing="0.5" class="font-sans">DHIGVEERRAJU G</text>
