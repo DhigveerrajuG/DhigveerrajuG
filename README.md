@@ -32,12 +32,11 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Robotics & Autonomous Systems** | Autonomous Surface Vessels (ASVs), Differential Steering Kinematics, Hydrodynamic Passive Ingestion |
-| **Embedded & Firmware** | C, C++, Arduino (Uno / Nano / Mega), ESP32, TETRIX PRIZM, Register-Level PWM Timers, L298N, L293D & BTS7960 Drivers |
-| **Computer Vision & AI** | Python 3, OpenCV, Adaptive HSV Segmentation, Real-Time Calibration, Ultralytics YOLOv8, PyTorch |
-| **Sensors & Actuators** | Waterproof Ultrasonic (JSN-SR04T / HC-SR04), MPU-6500/9250 IMU, DC Thrusters, Quadrature Optical Encoders, Relays |
-| **Software, Web & Backend** | HTML5, CSS3, Modern JavaScript (ES2022), FastAPI, SQLAlchemy, SQLite, Server-Sent Events (SSE), REST APIs |
-| **Design, Tools & Workflow** | Git, GitHub, Fusion 360, VS Code, Arduino IDE, Processing IDE, Linux Terminal |
+| **Languages** | C, C++, Python, JavaScript, HTML, CSS |
+| **Embedded & Robotics** | Arduino, ESP32, Ultrasonic Sensors, Motor Drivers |
+| **Computer Vision & AI** | OpenCV, YOLOv8, PyTorch |
+| **Web & Backend** | FastAPI, SQLAlchemy, SQLite |
+| **Tools** | Git, GitHub, VS Code, Arduino IDE, Fusion 360 |
 
 ---
 
