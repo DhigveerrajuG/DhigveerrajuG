@@ -6,9 +6,9 @@
 
 ### About Me
 
-I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at **GITAM Deemed University, Bengaluru** (2025–2029), based in India. I focus on **hands-on hardware prototyping**—bridging software algorithms, embedded microcontroller firmware, real-time computer vision, and physical intelligence systems.
+I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at **GITAM Deemed University, Bengaluru** (2025–2029), based in India. I focus on **hands-on hardware prototyping**—bridging software, embedded microcontroller firmware, and robotics systems.
 
-- **Focus Areas**: Autonomous Surface Vessels (ASV), Embedded Systems (C/C++, Arduino, ESP32), Computer Vision (OpenCV, YOLOv8), and Industrial Automation.
+- **Focus Areas**: Autonomous Surface Vessels (ASV), Embedded Systems (C/C++, Arduino, ESP32), and Industrial Automation.
 - **Hackathons**: Winner of **Smart India Hackathon (SIH) 2026** (24-hour build at GITAM Bengaluru) and participant in Internal SIH 2025 & 2026.
 - **Certifications**: *GitHub 101: Learn GitHub & Make Your First Contribution* (GitHub Community Club BLR, Oct 2026) and *Deeksharambh-SIP 2025* (GITAM Deemed University).
 - **Interactive Portfolio**: [dhigveerrajug.github.io/Vishwakarma](https://dhigveerrajug.github.io/Vishwakarma/)
@@ -32,19 +32,18 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | C, C++, Python, JavaScript, HTML, CSS |
+| **Languages** | C, C++, Python |
 | **Embedded & Robotics** | Arduino, ESP32, Ultrasonic Sensors, Motor Drivers |
-| **Computer Vision & AI** | OpenCV, YOLOv8, PyTorch |
-| **Web & Backend** | FastAPI, SQLAlchemy, SQLite |
 | **Tools** | Git, GitHub, VS Code, Arduino IDE, Fusion 360 |
 
 ---
 
 ### Currently Learning
 
+- **Computer Vision** fundamentals with **OpenCV**
+- **Web Basics**: **HTML** and **JavaScript**
 - **ROS / ROS2** node graph architecture, publisher/subscriber communication, and coordinate transforms.
 - Closed-loop **PID tuning** for precision velocity and position control in aquatic surface vessels.
-- Edge AI deployment and acceleration on **NVIDIA Jetson** hardware using TensorRT.
 - Custom 3D robot part modeling and mechanical simulation in **Fusion 360**.
 
 ---
