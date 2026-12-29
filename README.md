@@ -30,20 +30,72 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 ### Technical Skills
 
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/></a>
-</p>
+#### Languages
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | C, C++, Python |
-| **Embedded & Robotics** | Arduino, ESP32, Ultrasonic Sensors, Motor Drivers |
-| **Tools** | Git, GitHub, VS Code, Arduino IDE, Fusion 360 |
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="36" height="36" /><br />
+      <sub>C</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36" /><br />
+      <sub>C++</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36" /><br />
+      <sub>Python</sub>
+    </td>
+  </tr>
+</table>
+
+#### Embedded & Robotics
+
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="36" height="36" /><br />
+      <sub>Arduino</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/espressif" alt="ESP32" width="36" height="36" /><br />
+      <sub>ESP32</sub>
+    </td>
+    <td align="center" width="120">
+      <sub>Ultrasonic Sensors</sub>
+    </td>
+    <td align="center" width="120">
+      <sub>Motor Drivers</sub>
+    </td>
+  </tr>
+</table>
+
+#### Tools
+
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="36" height="36" /><br />
+      <sub>Git</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" width="36" height="36" /><br />
+      <sub>GitHub</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="36" height="36" /><br />
+      <sub>VS Code</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino IDE" width="36" height="36" /><br />
+      <sub>Arduino IDE</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Fusion 360" width="36" height="36" /><br />
+      <sub>Fusion 360</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
