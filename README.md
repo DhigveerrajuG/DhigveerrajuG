@@ -30,21 +30,24 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 ### Technical Skills
 
-#### Languages
+#### Programming Languages
 
 <table>
   <tr>
-    <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="36" height="36" /><br />
-      <sub>C</sub>
+    <td align="center" width="110">
+      <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="36" height="36" alt="C" />
+      </a><br/><sub><b>C</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36" /><br />
-      <sub>C++</sub>
+    <td align="center" width="110">
+      <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" />
+      </a><br/><sub><b>C++</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36" /><br />
-      <sub>Python</sub>
+    <td align="center" width="110">
+      <a href="https://www.python.org" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36" height="36" alt="Python" />
+      </a><br/><sub><b>Python</b></sub>
     </td>
   </tr>
 </table>
@@ -53,20 +56,14 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 <table>
   <tr>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="36" height="36" /><br />
-      <sub>Arduino</sub>
+    <td align="center" width="110">
+      <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="36" height="36" alt="Arduino" />
+      </a><br/><sub><b>Arduino</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/espressif" alt="ESP32" width="36" height="36" /><br />
-      <sub>ESP32</sub>
-    </td>
-    <td align="center" width="120">
-      <sub>Ultrasonic Sensors</sub>
-    </td>
-    <td align="center" width="120">
-      <sub>Motor Drivers</sub>
-    </td>
+    <td align="center" width="110"><sub><b>ESP32</b></sub></td>
+    <td align="center" width="130"><sub><b>Ultrasonic Sensors</b></sub></td>
+    <td align="center" width="110"><sub><b>Motor Drivers</b></sub></td>
   </tr>
 </table>
 
@@ -74,26 +71,19 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 <table>
   <tr>
-    <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="36" height="36" /><br />
-      <sub>Git</sub>
+    <td align="center" width="110">
+      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" height="36" alt="Git" />
+      </a><br/><sub><b>Git</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" width="36" height="36" /><br />
-      <sub>GitHub</sub>
+    <td align="center" width="110">
+      <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" />
+      </a><br/><sub><b>VS Code</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="36" height="36" /><br />
-      <sub>VS Code</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino IDE" width="36" height="36" /><br />
-      <sub>Arduino IDE</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Fusion 360" width="36" height="36" /><br />
-      <sub>Fusion 360</sub>
-    </td>
+    <td align="center" width="110"><sub><b>GitHub</b></sub></td>
+    <td align="center" width="110"><sub><b>Arduino IDE</b></sub></td>
+    <td align="center" width="110"><sub><b>Fusion 360</b></sub></td>
   </tr>
 </table>
 
