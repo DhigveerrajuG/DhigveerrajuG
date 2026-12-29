@@ -32,60 +32,27 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 #### Programming Languages
 
-<table>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="36" height="36" alt="C" />
-      </a><br/><sub><b>C</b></sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" />
-      </a><br/><sub><b>C++</b></sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36" height="36" alt="Python" />
-      </a><br/><sub><b>Python</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40" /></a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" /></a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /></a>
+</p>
 
 #### Embedded & Robotics
 
-<table>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="36" height="36" alt="Arduino" />
-      </a><br/><sub><b>Arduino</b></sub>
-    </td>
-    <td align="center" width="110"><sub><b>ESP32</b></sub></td>
-    <td align="center" width="130"><sub><b>Ultrasonic Sensors</b></sub></td>
-    <td align="center" width="110"><sub><b>Motor Drivers</b></sub></td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40" /></a>
+  <a href="https://www.espressif.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/espressif/E7352C" alt="ESP32" width="40" height="40" /></a>
+</p>
 
 #### Tools
 
-<table>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" height="36" alt="Git" />
-      </a><br/><sub><b>Git</b></sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" />
-      </a><br/><sub><b>VS Code</b></sub>
-    </td>
-    <td align="center" width="110"><sub><b>GitHub</b></sub></td>
-    <td align="center" width="110"><sub><b>Arduino IDE</b></sub></td>
-    <td align="center" width="110"><sub><b>Fusion 360</b></sub></td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" /></a>
+  <a href="https://github.com/DhigveerrajuG" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="40" height="40" /></a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" /></a>
+  <a href="https://www.autodesk.com/products/fusion-360/overview" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Fusion 360" width="40" height="40" /></a>
+</p>
 
 ---
 
