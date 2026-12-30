@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/DhigveerrajuG/DhigveerrajuG/main/assets/banner.svg" alt="Dhigveerraju G - Robotics & AI" width="100%" />
+  <img src="https://raw.githubusercontent.com/DhigveerrajuG/DhigveerrajuG/main/assets/banner.svg" alt="Dhigveerraju G - Robotics & Embedded Systems" width="100%" />
 </div>
 
 ---
@@ -8,7 +8,7 @@
 
 I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at **GITAM Deemed University, Bengaluru** (2025–2029), based in India. I focus on **hands-on hardware prototyping**—bridging software, embedded microcontroller firmware, and robotics systems.
 
-- **Focus Areas**: Autonomous Surface Vessels (ASV), Embedded Systems (C/C++, Arduino, ESP32), and Industrial Automation.
+- **Focus Areas**: Autonomous Surface Vessels (ASV), Embedded Systems (`C`, `C++`, `Arduino`, `ESP32`), and Industrial Automation.
 - **Hackathons**: Winner of **Smart India Hackathon (SIH) 2026** (24-hour build at GITAM Bengaluru) and participant in Internal SIH 2025 & 2026.
 - **Certifications**: *GitHub 101: Learn GitHub & Make Your First Contribution* (GitHub Community Club BLR, Oct 2026) and *Deeksharambh-SIP 2025* (GITAM Deemed University).
 - **Interactive Portfolio**: [dhigveerrajug.github.io/Vishwakarma](https://dhigveerrajug.github.io/Vishwakarma/)
@@ -16,21 +16,7 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 ---
 
-### Featured Projects
-
-| Project | Description | Core Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **Aqua-Sentry (Autonomous ASV)** | WasteShark-inspired catamaran floating waste collector prototype using passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance. | `Python` • `OpenCV` • `Arduino` • `C++` | [Repository](https://github.com/DhigveerrajuG/Aqua-Sentry) |
-| **Conveyor Sentinel AI** | Real-time industrial belt inspection pipeline detecting longitudinal tears, punctures, and cracks at 42+ FPS using YOLOv8 with a live telemetry HUD and opto-isolated safety relay cutoff (&lt;22ms). | `Python` • `YOLOv8` • `OpenCV` • `PyTorch` | [Repository](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System) |
-| **Vishwakarma Portfolio** | Modern Robotics & AI engineering portfolio showcasing autonomous YOLOv8 edge vision, embedded PWM motor actuation, and physical intelligence systems. | `JavaScript` • `TypeScript` • `OpenCV` • `Arduino` | [Repository](https://github.com/DhigveerrajuG/Vishwakarma) · [Live](https://dhigveerrajug.github.io/Vishwakarma/) |
-| **SIH Operations Engine (`GBlr26sIh`)** | Real-time floor issue-resolution portal and organizer command center for Smart India Hackathon, built with FastAPI, SQLAlchemy, SQLite, and Server-Sent Events (SSE). | `FastAPI` • `SQLAlchemy` • `JavaScript` • `SSE` | [Repository](https://github.com/DhigveerrajuG/GBlr26sIh) |
-| **GITAM Bengaluru SIH Portal** | Official portal, team registration, and 24-hour support desk for Smart India Hackathon at Venture Development Centre (VDC), GITAM Bengaluru. | `HTML` • `JavaScript` • `CSS` | [Repository](https://github.com/DhigveerrajuG/GITAMBlrSIH) |
-
----
-
 ### Technical Skills
-
-<br/>
 
 #### Programming Languages
 
@@ -66,31 +52,27 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
   <a href="https://www.autodesk.com/products/fusion-360/overview" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Fusion 360" width="44" height="44" /></a>
 </p>
 
-<br/>
-
 ---
 
 ### Currently Learning
 
 - **Computer Vision** fundamentals with **OpenCV**
 - **Web Basics**: **HTML** and **JavaScript**
-- **ROS / ROS2** node graph architecture, publisher/subscriber communication, and coordinate transforms.
-- Closed-loop **PID tuning** for precision velocity and position control in aquatic surface vessels.
-- Custom 3D robot part modeling and mechanical simulation in **Fusion 360**.
+- **ROS / ROS2** node graph architecture, publisher/subscriber communication, and coordinate transforms
+- Closed-loop **PID tuning** for precision velocity and position control in aquatic surface vessels
+- Custom 3D robot part modeling and mechanical simulation in **Fusion 360**
 
 ---
 
-### Latest GitHub Repositories
+### Featured Projects
 
-<!-- LATEST_REPOS:START -->
-| Repository | Description | Language | Updated |
-| :--- | :--- | :---: | :---: |
-| [Aqua-Sentry](https://github.com/DhigveerrajuG/Aqua-Sentry) | WasteShark-inspired autonomous catamaran floating waste collector prototype | `Python` | — |
-| [Autonomous-Industrial-Conveyor-Belt-Inspection-System](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System) | Real-time industrial conveyor belt defect inspection system | `Python` | — |
-| [Vishwakarma](https://github.com/DhigveerrajuG/Vishwakarma) | Robotics & AI engineering portfolio | `JavaScript` | — |
-| [GBlr26sIh](https://github.com/DhigveerrajuG/GBlr26sIh) | Real-time floor issue-resolution portal for Smart India Hackathon | `Python` | — |
-| [GITAMBlrSIH](https://github.com/DhigveerrajuG/GITAMBlrSIH) | Smart India Hackathon portal at GITAM Bengaluru | `HTML` | — |
-<!-- LATEST_REPOS:END -->
+| Project | Description | Core Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **Aqua-Sentry (Autonomous ASV)** | WasteShark-inspired catamaran floating waste collector prototype using passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance. | `Python` • `OpenCV` • `Arduino` • `C++` | [Repository](https://github.com/DhigveerrajuG/Aqua-Sentry) |
+| **Conveyor Sentinel AI** | Real-time industrial belt inspection pipeline detecting longitudinal tears, punctures, and cracks at 42+ FPS using YOLOv8 with a live telemetry HUD and opto-isolated safety relay cutoff (&lt;22ms). | `Python` • `YOLOv8` • `OpenCV` • `PyTorch` | [Repository](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System) |
+| **Vishwakarma Portfolio** | Modern Robotics & AI engineering portfolio showcasing autonomous YOLOv8 edge vision, embedded PWM motor actuation, and physical intelligence systems. | `JavaScript` • `TypeScript` • `OpenCV` • `Arduino` | [Repository](https://github.com/DhigveerrajuG/Vishwakarma) · [Live](https://dhigveerrajug.github.io/Vishwakarma/) |
+| **SIH Operations Engine (`GBlr26sIh`)** | Real-time floor issue-resolution portal and organizer command center for Smart India Hackathon, built with FastAPI, SQLAlchemy, SQLite, and Server-Sent Events (SSE). | `FastAPI` • `SQLAlchemy` • `JavaScript` • `SSE` | [Repository](https://github.com/DhigveerrajuG/GBlr26sIh) |
+| **GITAM Bengaluru SIH Portal** | Official portal, team registration, and 24-hour support desk for Smart India Hackathon at Venture Development Centre (VDC), GITAM Bengaluru. | `HTML` • `JavaScript` • `CSS` | [Repository](https://github.com/DhigveerrajuG/GITAMBlrSIH) |
 
 ---
 

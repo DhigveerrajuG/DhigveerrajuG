@@ -20,10 +20,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Update README with latest GitHub updates
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
+      - name: Update README stats cache
         run: python .github/scripts/update_readme.py
 
       - name: Commit and push if changed
