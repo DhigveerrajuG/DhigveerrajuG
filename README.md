@@ -11,7 +11,7 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 - **Focus Areas**: Autonomous Surface Vessels (ASV), Embedded Systems, and Industrial Automation.
 - **Hackathons**: Winner of **Smart India Hackathon (SIH) 2026** (24-hour build at GITAM Bengaluru) and participant in Internal SIH 2025 & 2026.
 - **Certifications**: *GitHub 101: Learn GitHub & Make Your First Contribution* (GitHub Community Club BLR, Oct 2026) and *Deeksharambh-SIP 2025* (GITAM Deemed University).
-- **Open To**: Robotics engineering internships, embedded systems research, open-source contributions, and autonomous systems mentorship.
+- **Open To**: Robotics engineering internships, embedded systems research, open-source contributions.
 
 ---
 
