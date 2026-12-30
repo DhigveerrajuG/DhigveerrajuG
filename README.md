@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://dhigveerrajug.github.io/Vishwakarma/">Portfolio</a> &nbsp;·&nbsp;
   <a href="#technical-skills">Technical Skills</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
-  <a href="https://github.com/DhigveerrajuG">GitHub</a>
+  <a href="#featured-projects">Featured Projects</a>
 </p>
 
 ## About Me
@@ -42,12 +41,10 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
     <td align="center" width="280">
       <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" /></a>
       &nbsp;&nbsp;&nbsp;
-      <a href="https://github.com/DhigveerrajuG" target="_blank" rel="noreferrer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" />
-          <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40" />
-        </picture>
-      </a>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" />
+        <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40" />
+      </picture>
       &nbsp;&nbsp;&nbsp;
       <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" /></a>
       &nbsp;&nbsp;&nbsp;
@@ -95,6 +92,5 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 ---
 
 <p align="center">
-  <a href="https://dhigveerrajug.github.io/Vishwakarma/">Portfolio</a> &nbsp;•&nbsp;
-  <a href="https://github.com/DhigveerrajuG">GitHub (@DhigveerrajuG)</a>
+  <a href="https://dhigveerrajug.github.io/Vishwakarma/">Vishwakarma Portfolio</a>
 </p>
