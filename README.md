@@ -80,6 +80,20 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 ---
 
+### Latest GitHub Repositories
+
+<!-- LATEST_REPOS:START -->
+| Repository | Description | Language | Updated |
+| :--- | :--- | :---: | :---: |
+| [Aqua-Sentry](https://github.com/DhigveerrajuG/Aqua-Sentry) | WasteShark-inspired autonomous catamaran floating waste collector prototype | `Python` | — |
+| [Autonomous-Industrial-Conveyor-Belt-Inspection-System](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System) | Real-time industrial conveyor belt defect inspection system | `Python` | — |
+| [Vishwakarma](https://github.com/DhigveerrajuG/Vishwakarma) | Robotics & AI engineering portfolio | `JavaScript` | — |
+| [GBlr26sIh](https://github.com/DhigveerrajuG/GBlr26sIh) | Real-time floor issue-resolution portal for Smart India Hackathon | `Python` | — |
+| [GITAMBlrSIH](https://github.com/DhigveerrajuG/GITAMBlrSIH) | Smart India Hackathon portal at GITAM Bengaluru | `HTML` | — |
+<!-- LATEST_REPOS:END -->
+
+---
+
 ### GitHub Activity & Stats
 
 <div align="center">
