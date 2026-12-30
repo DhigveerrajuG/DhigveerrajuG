@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 140" width="100%" height="140" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a0e17" />
-      <stop offset="50%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#070a10" />
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
 
     <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -18,7 +18,7 @@
     </linearGradient>
 
     <pattern id="circuitGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262d" stroke-width="0.6" stroke-opacity="0.5" />
     </pattern>
 
     <style>
@@ -31,13 +31,13 @@
     </style>
   </defs>
 
-  <rect width="840" height="140" rx="10" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.2" />
+  <rect width="840" height="140" rx="10" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.2" />
   <rect width="840" height="140" rx="10" fill="url(#circuitGrid)" />
   <path d="M 0 10 Q 0 0 10 0 L 830 0 Q 840 0 840 10 L 840 3.5 L 0 3.5 Z" fill="url(#beamGrad)" />
 
-  <rect x="736" y="22" width="76" height="20" rx="3" fill="#0f172a" stroke="#1e293b" stroke-width="0.8" />
-  <text x="758" y="35.5" fill="#94a3b8" font-size="10" font-weight="600" class="label-mono">INDIA</text>
+  <rect x="736" y="22" width="76" height="20" rx="3" fill="#161b22" stroke="#30363d" stroke-width="0.8" />
+  <text x="758" y="35.5" fill="#8b949e" font-size="10" font-weight="600" class="label-mono">INDIA</text>
 
   <text x="36" y="74" fill="url(#textGrad)" font-size="34" font-weight="800" letter-spacing="0.5" class="font-sans">DHIGVEERRAJU G</text>
-  <text x="38" y="102" fill="#38bdf8" font-size="13.5" font-weight="600" letter-spacing="0.3" class="font-sans">Robotics &amp; Embedded Systems • Hardware &amp; Firmware Prototyper</text>
+  <text x="38" y="102" fill="#58a6ff" font-size="13.5" font-weight="600" letter-spacing="0.3" class="font-sans">Robotics &amp; Embedded Systems • Hardware &amp; Firmware Prototyper</text>
 </svg>
