@@ -75,8 +75,8 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhigveerrajuG&theme=github_dark&cache_bust=2026123018" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhigveerrajuG&theme=default&cache_bust=2026123018" alt="DhigveerrajuG GitHub Profile Details" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhigveerrajuG&theme=github_dark&cache_bust=2026123104" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhigveerrajuG&theme=default&cache_bust=2026123104" alt="DhigveerrajuG GitHub Profile Details" width="100%" />
   </picture>
 </div>
 
@@ -84,8 +84,8 @@ I am a **Mechatronics, Robotics, and Automation Engineering** undergraduate at *
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DhigveerrajuG&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e&count_private=true&cache_bust=2026123018" />
-    <img src="https://streak-stats.demolab.com/?user=DhigveerrajuG&theme=default&count_private=true&cache_bust=2026123018" alt="GitHub Streak Stats" width="65%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DhigveerrajuG&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e&count_private=true&cache_bust=2026123104" />
+    <img src="https://streak-stats.demolab.com/?user=DhigveerrajuG&theme=default&count_private=true&cache_bust=2026123104" alt="GitHub Streak Stats" width="65%" />
   </picture>
 </div>
 
